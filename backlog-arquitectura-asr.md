@@ -5,8 +5,8 @@ A continuación, se tiene link para las 10 ASR’s (historias de usuario de arqu
 | Id                    | Nombre                                                 | Resumen |
 |-----------------------|--------------------------------------------------------|---------|
 | [HU01](Historia-01)   | Consultar el listado de actores                        |         |
-| [HU02](Historia--02)  | Consultar la información detallada de un actor         |         |
-| [HU03](Historia--03)  | Consultar el listado de directores                     |         |
+| [HU02](Historia-02)   | Consultar la información detallada de un actor         |         |
+| [HU03](Historia-03)   | Consultar el listado de directores                     |         |
 | [HU04](Historia-04)   | Consultar la información detallada de un director      |         |
 | [HU05](Historia-05)   | Consultar listado de géneros                           |         |
 | [HU06](Historia-06)   | Consultar la información detallada de un género        |         |
