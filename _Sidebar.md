@@ -1,5 +1,5 @@
-### Información del grupo de trabajo.
-* [Información del Grupo de trabajo](Home)
+### Información del grupo de trabajo
+* [Información del grupo de trabajo](Home)
 
 ### Backlog de Arquitectura
-* [Backlog de Arquitectura - ASRs](Backlog-Arquitectura-ASR)
+* [Backlog de arquitectura - ASRs](Backlog-Arquitectura-ASR)
