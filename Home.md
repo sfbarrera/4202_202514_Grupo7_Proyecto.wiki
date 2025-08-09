@@ -9,4 +9,4 @@
 |Restrepo Bonilla | Juan Jose       |jj.restrepob1@uniandes.edu.co  | JuanJoseRestrepo33 |
 
 ## Semana 1 
-* [Backlog de Arquitectura - ASRs](backlog-arquitectura-asr)
+* [Backlog de Arquitectura - ASRs](Backlog-Arquitectura-ASR)
