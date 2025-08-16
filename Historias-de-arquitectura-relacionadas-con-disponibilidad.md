@@ -1,6 +1,6 @@
 # Historias de Arquitectura Relacionadas con Disponibilidad- Proyecto Grupo 7
 
-A continuación, se tiene link para las 12 ASR’s (historias de usuario de arquitectura) identificadas a partir de la lectura del proyecto del curso. 
+A continuación, se tiene las 12 historias de arquitectura de Disponibilidad identificadas a partir de la lectura del proyecto del curso. 
 
 | Id      | Nombre                                                 | Responsable        |
 |---------|--------------------------------------------------------|--------------------|
