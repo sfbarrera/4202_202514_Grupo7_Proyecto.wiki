@@ -11,7 +11,7 @@ A continuación, se tiene las 12 historias de arquitectura de Disponibilidad ide
 | HUA05   | Como cliente (hospital/clinica/laboratorio), cuando creo un pedido en línea con consulta de disponibilidad de productos en tiempo real dado que el sistema opera normalmente, quiero recibir el cálculo del tiempo de entrega y la notificación de la fecha estimada para conocer el tiempo que este pedido tomara en llegar a mi sitio de despacho. Esto debe suceder con un tiempo de respuesta ≤ 2 segundos. | Harold Bartolo|
 | HUA06   | Como cliente (hospital/clinica/laboratorio), cuando realizo el registro y carga inicial de mis datos en la aplicación dado que el sistema opera normalmente, quiero completar el proceso sin demoras para empezar a utilizar el sistema. Esto debe suceder con un tiempo de respuesta ≤ 1 segundo. | Harold Bartolo|
 | HUA07   | Como usuario operador de bodega, cuando realizo la búsqueda de un producto dado que el sistema opera normalmente, quiero que se localice el producto en bodega para poder ubicarlo y realizar la recolección del producto. Esto debe suceder con un tiempo de respuesta ≤ 1 segundo. | Edwin Hurtado|
-| HUA08   | | Edwin Hurtado|
+| HUA08   | Como operador de bodega, cuando doy clic en generar rutas logísticas, dado que el sistema opera normalmente, quiero que el sistema genere la ruta logística para hasta 20 camiones, Esto debe suceder con un tiempo de respuesta ≤ 5 segundos.| Edwin Hurtado|
 | HUA09   | | Edwin Hurtado|
 | HUA10   | | Juan Restrepo|
 | HUA11   | | Juan Restrepo|
