@@ -1,6 +1,6 @@
-# Backlog de Arquitectura - Proyecto Grupo 7
+# Backlog de Arquitectura - Proyecto Grupo 7 - **Seguridad**
 
-A continuación, se presenta las 12 ASR’s (historias de usuario de arquitectura) identificadas a partir de la lectura del proyecto del curso, que esta enfocado a la seguridad. 
+A continuación, se presenta las 15 ASR’s (historias de usuario de arquitectura) identificadas a partir de la lectura del proyecto del curso, que está enfocado a la seguridad. 
 
 | Id      | Nombre                                                 | Atributo de Calidad|
 |---------|--------------------------------------------------------|--------------------|
